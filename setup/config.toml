@@ -1,0 +1,18 @@
+[mcp_servers.coplay_mcp]
+command = "uvx"
+args = ["--python", ">=3.11", "coplay-mcp-server@latest"]
+startup_timeout_sec = 720.0
+
+[mcp_servers.coplay_mcp.env]
+MCP_TOOL_TIMEOUT = "720000"
+
+[mcp_servers.ai_game_developer]
+url = "http://localhost:8080"
+startup_timeout_sec = 60
+MCP_TOOL_TIMEOUT = "720000"
+
+[mcp_servers.blender]
+command = "cmd"
+args = ["/c", "uvx", "blender-mcp"]
+startup_timeout_sec = 60
+MCP_TOOL_TIMEOUT = "720000"
